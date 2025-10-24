@@ -31,7 +31,7 @@ public class MainTask2 {
      */
     public void moveTo(Person person, Position destination, Transport transport) {
         person.walk(transport.getPosition());
-        transport.moveTo(person.getPosition(), destination);
+        transport.moveTo(person, destination);
         person.walk(destination);
         assert person.getPosition() == destination;
     }

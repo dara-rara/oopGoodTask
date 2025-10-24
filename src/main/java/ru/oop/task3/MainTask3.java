@@ -30,7 +30,7 @@ public class MainTask3 {
     public void moveTo(Person person, Position destination, List<Transport> transports) {
         transports.forEach(transport -> {
             person.walk(transport.getPosition());
-            transport.moveTo(person.getPosition(), destination);
+            transport.moveTo(person, destination);
         });
         person.walk(destination);
         assert person.getPosition() == destination;
